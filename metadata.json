@@ -1,0 +1,6 @@
+{
+  "name": "Protocole AEGIS",
+  "description": "Jeu d'action-défense tactique et roguelite aérien en 3D sur Paris (Tour Eiffel & Champ-de-Mars) avec Google Maps Photorealistic 3D Tiles et Three.js.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

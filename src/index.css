@@ -1,0 +1,157 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #070b14;
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-display {
+  font-family: "Chakra Petch", system-ui, sans-serif;
+}
+
+.font-mono-num {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Chamfered tactical panel cuts — pure CSS, zero backdrop-filter over WebGL */
+.aegis-chamfer {
+  clip-path: polygon(
+    10px 0,
+    calc(100% - 10px) 0,
+    100% 10px,
+    100% calc(100% - 10px),
+    calc(100% - 10px) 100%,
+    10px 100%,
+    0 calc(100% - 10px),
+    0 10px
+  );
+}
+
+.aegis-chamfer-sm {
+  clip-path: polygon(
+    7px 0,
+    100% 0,
+    100% calc(100% - 7px),
+    calc(100% - 7px) 100%,
+    0 100%,
+    0 7px
+  );
+}
+
+/* Smoked dark tactical glass without backdrop-filter over WebGL */
+.aegis-panel {
+  background: linear-gradient(
+    180deg,
+    rgba(10, 17, 32, 0.92) 0%,
+    rgba(5, 9, 19, 0.94) 100%
+  );
+  border: 1px solid rgba(0, 240, 255, 0.28);
+  box-shadow:
+    inset 0 1px 0 rgba(0, 240, 255, 0.14),
+    0 12px 32px rgba(0, 0, 0, 0.62);
+}
+
+.aegis-panel-flir {
+  background: linear-gradient(
+    180deg,
+    rgba(15, 19, 24, 0.93) 0%,
+    rgba(8, 10, 14, 0.95) 100%
+  );
+  border: 1px solid rgba(255, 176, 72, 0.4);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 224, 178, 0.12),
+    0 12px 32px rgba(0, 0, 0, 0.72);
+}
+
+.aegis-panel-day {
+  background: linear-gradient(
+    180deg,
+    rgba(10, 18, 32, 0.9) 0%,
+    rgba(7, 13, 24, 0.92) 100%
+  );
+  border: 1px solid rgba(110, 226, 255, 0.38);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.16),
+    0 10px 28px rgba(0, 0, 0, 0.42);
+}
+
+/* Roguelite Upgrade Cards matching chamfered glowing rarity art direction */
+.aegis-upgrade-common {
+  background: linear-gradient(
+    180deg,
+    rgba(10, 24, 34, 0.95) 0%,
+    rgba(6, 12, 22, 0.97) 100%
+  );
+  border: 1px solid rgba(0, 240, 255, 0.55);
+  box-shadow:
+    inset 0 0 24px rgba(0, 240, 255, 0.08),
+    0 14px 36px rgba(0, 0, 0, 0.65);
+}
+
+.aegis-upgrade-common:hover {
+  border-color: #00f0ff;
+  box-shadow:
+    inset 0 0 28px rgba(0, 240, 255, 0.16),
+    0 0 32px rgba(0, 240, 255, 0.35);
+}
+
+.aegis-upgrade-rare {
+  background: linear-gradient(
+    180deg,
+    rgba(10, 22, 46, 0.95) 0%,
+    rgba(6, 12, 28, 0.97) 100%
+  );
+  border: 1px solid rgba(59, 130, 246, 0.68);
+  box-shadow:
+    inset 0 0 26px rgba(59, 130, 246, 0.12),
+    0 14px 36px rgba(0, 0, 0, 0.65);
+}
+
+.aegis-upgrade-rare:hover {
+  border-color: #60a5fa;
+  box-shadow:
+    inset 0 0 30px rgba(59, 130, 246, 0.22),
+    0 0 36px rgba(59, 130, 246, 0.42);
+}
+
+.aegis-upgrade-epic {
+  background: linear-gradient(
+    180deg,
+    rgba(34, 24, 8, 0.95) 0%,
+    rgba(14, 11, 6, 0.97) 100%
+  );
+  border: 1px solid rgba(255, 184, 0, 0.78);
+  box-shadow:
+    inset 0 0 28px rgba(255, 184, 0, 0.14),
+    0 0 26px rgba(255, 184, 0, 0.24),
+    0 14px 36px rgba(0, 0, 0, 0.7);
+}
+
+.aegis-upgrade-epic:hover {
+  border-color: #ffd564;
+  box-shadow:
+    inset 0 0 34px rgba(255, 184, 0, 0.24),
+    0 0 42px rgba(255, 184, 0, 0.48);
+}
+
+/* Subtle FLIR scanline overlay (pure CSS gradient, no backdrop-filter) */
+.flir-scanlines {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.025) 0px,
+    rgba(255, 255, 255, 0.025) 1px,
+    transparent 1px,
+    transparent 4px
+  );
+}
